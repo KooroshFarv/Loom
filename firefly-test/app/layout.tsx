@@ -8,7 +8,7 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono-family'
 
 export const metadata: Metadata = {
   title: 'Aperture — Brief to Image',
-  description: 'A free text brief, structured by Claude, rendered by gpt-image-1.'
+  description: 'A free text brief, structured by Claude, rendered by GPT Image.'
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

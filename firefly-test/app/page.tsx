@@ -67,7 +67,7 @@ export default function Page() {
       </div>
 
       <section className="hero">
-        <p className="eyebrow">Claude + gpt-image-1</p>
+        <p className="eyebrow">Claude + GPT Image</p>
         <h1 className="headline">
           Describe it loosely.<br />
           <span className="accent">Watch it get precise.</span>
